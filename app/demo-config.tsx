@@ -12,6 +12,8 @@ export const slowDown_search = 0;
 
 export const showBreakingNews = false;
 
+export const showSkillChooser = false;
+
 // //////////////////////////////////////////////////////
 export const enableTanstackQueryDevTools = false;
 

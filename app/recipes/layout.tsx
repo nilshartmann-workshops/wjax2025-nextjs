@@ -2,6 +2,8 @@ import { ReactNode } from "react";
 import RecipesHeader from "@/app/components/layout/RecipesHeader.tsx";
 import { Timer } from "@/app/components/Timer.tsx";
 import BreakingNews from "@/app/components/BreakingNews.tsx";
+import SkillChooser from "@/app/components/SkillChooser.tsx";
+import { showSkillChooser } from "@/app/demo-config.tsx";
 
 type RecipesLayoutProps = {
   children: ReactNode;
@@ -11,6 +13,7 @@ export default function RecipesLayout({ children }: RecipesLayoutProps) {
   return (
     <>
       <RecipesHeader>
+        {showSkillChooser && <SkillChooser />}
         <div
           className={
             "max-w-80 rounded-lg bg-goldgray/70 p-4 hover:bg-goldgray/80"

@@ -5,6 +5,7 @@ import GlobalNavBar from "@/app/components/layout/GlobalNavBar.tsx";
 import { NewsletterRegistration } from "@/app/components/layout/NewsletterRegistration.tsx";
 import Footer from "@/app/components/layout/Footer.tsx";
 import Link from "next/link";
+import { SkillContextProvider } from "@/app/components/SkillContext.tsx";
 
 export const metadata: Metadata = {
   title: "Recipify Next.js demo",
@@ -19,6 +20,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <script src="/hover-link.js" async></script>
         <link href="/fonts/google-fonts.css" rel="stylesheet" />
         <link href="/fontawesome/css/fontawesome.css" rel="stylesheet" />
         <link href="/fontawesome/css/brands.css" rel="stylesheet" />
@@ -26,7 +28,7 @@ export default function RootLayout({
         <link href="/fontawesome/css/solid.css" rel="stylesheet" />
         <title>Recipify Next.js Demo</title>
       </head>
-      <body suppressHydrationWarning>
+      <body suppressHydrationWarning className={"overflow-y-scroll"}>
         <div className={"flex min-h-svh flex-col"}>
           <div className={"container mx-auto h-16"}>
             <div className={"flex h-full items-center justify-between"}>

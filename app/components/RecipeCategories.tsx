@@ -1,6 +1,7 @@
 import { RecipeDto } from "./api-types.ts";
 import { formatMinuteDuration } from "./FormatMinuteDuration.tsx";
 import { LikesWidget } from "@/app/components/LikesWidget.tsx";
+import OverallTime from "@/app/components/OverallTime.tsx";
 
 type RecipeCategoriesProps = {
   recipe: RecipeDto;
@@ -12,10 +13,10 @@ export function RecipeCategories({ recipe, hideTime }: RecipeCategoriesProps) {
     <div className={"space-y-2"}>
       <LikesWidget recipe={recipe} />
       {hideTime || (
-        <p className="me-2 inline-block rounded border border-green bg-white p-2 text-[15px] text-green">
-          <i className="fa-regular fa-clock mr-2"></i>
-          {formatMinuteDuration(recipe.cookTime + recipe.preparationTime)}
-        </p>
+        <OverallTime
+          preparationTime={recipe.preparationTime}
+          cookTime={recipe.cookTime}
+        />
       )}
       {recipe.categories.map((c) => (
         <p
