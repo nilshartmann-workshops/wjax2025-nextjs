@@ -45,7 +45,7 @@ export default function RootLayout({
             </div>
           </div>
 
-          {children}
+          <SkillContextProvider>{children}</SkillContextProvider>
 
           <Footer />
         </div>
