@@ -11,6 +11,10 @@ const nextConfig = {
   async rewrites() {
     return [
       {
+        source: '/images/:path*',
+        destination: 'http://localhost:8080/images/:path*',
+      },
+      {
         source: "/backend/:slug*",
         destination: "http://localhost:8080/:slug*",
       },

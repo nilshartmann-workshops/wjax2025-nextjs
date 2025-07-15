@@ -20,7 +20,7 @@ export function RecipeCategories({ recipe, hideTime }: RecipeCategoriesProps) {
       )}
       {recipe.categories.map((c) => (
         <p
-          key={c.description + "_" + c.title}
+          key={c.id}
           className={
             "me-2 inline-block rounded border border-green bg-white p-2 text-[15px] text-green"
           }

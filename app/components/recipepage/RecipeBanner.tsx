@@ -11,7 +11,7 @@ export function RecipeBanner({ recipe }: RecipeBannerProps) {
   return (
     <div
       style={{
-        "--recipe-bg-image": `url('/images/recipes/food_${recipe.id}.png')`,
+        "--recipe-bg-image": `url('${recipe.image}')`,
       }}
     >
       <div className={`recipify-header-wrap pb-12 pe-8 ps-8 pt-12`}>
@@ -50,8 +50,8 @@ export function RecipeBanner({ recipe }: RecipeBannerProps) {
             <div className={"overflow-hidden"}>
               <img
                 className="w-full transform rounded object-cover transition-all duration-1000 ease-in-out hover:scale-125 sm:mt-4 sm:max-h-80 md:mt-0"
-                src={`/images/recipes/food_${recipe.id}.png`}
-                alt={recipe.title}
+                src={recipe.image.src}
+                alt={recipe.image.title}
               />
             </div>
           </div>

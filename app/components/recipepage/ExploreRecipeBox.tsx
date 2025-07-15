@@ -15,15 +15,15 @@ export default function ExploreRecipeBox({ recipe }: ExploreRecipeBoxProps) {
     <div
       className={"border-teal rounded-lg"}
       style={{
-        "--recipe-bg-image": `url('/images/recipes/food_${recipe.id}.png')`,
+        "--recipe-bg-image": `url('${recipe.image.src}')`,
       }}
     >
       <div className={"transform"}>
         <div className={"overflow-hidden"}>
           <img
             className="h-48 max-h-full w-full max-w-full transform rounded object-cover"
-            src={`/images/recipes/food_${recipe.id}.png`}
-            alt={recipe.title}
+            src={recipe.image.src}
+            alt={recipe.image.title}
           />
 
           <div className={"absolute bottom-2 w-full"}>

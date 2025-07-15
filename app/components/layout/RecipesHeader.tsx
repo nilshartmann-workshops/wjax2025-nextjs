@@ -13,7 +13,7 @@ export default function RecipesHeader({ children }: RecipesHeaderProps) {
       <header
         className={"flex h-24 items-center bg-cover bg-center"}
         style={{
-          backgroundImage: "url('/images/landing-page.png')",
+          backgroundImage: "url('/assets/images/landing-page.png')",
         }}
       >
         <div className={"container mx-auto"}>

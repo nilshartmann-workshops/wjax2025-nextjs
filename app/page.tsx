@@ -8,7 +8,7 @@ export default function LandingPage() {
       className={"min-w-screen flex-grow bg-cover"}
       style={{
         backgroundImage:
-          "radial-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0)), url('/images/landing-page.png')",
+          "radial-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0)), url('/assets/images/landing-page.png')",
       }}
     >
       <div className="px-4 pt-32 text-center font-space font-bold">

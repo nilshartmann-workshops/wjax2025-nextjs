@@ -20,8 +20,8 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
             <div className={"overflow-hidden"}>
               <img
                 className="mb-2 h-48 max-h-full w-full max-w-full transform rounded object-cover transition-all duration-500 ease-in-out hover:scale-110"
-                src={`/images/recipes/food_${recipe.id}.png`}
-                alt="image1"
+                src={recipe.image.src}
+                alt={recipe.image.title}
               />
             </div>
           </Link>

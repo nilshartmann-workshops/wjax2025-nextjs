@@ -40,67 +40,40 @@ export const PostNewsletterRegistrationResponse = z.object({
   email: z.string(),
 });
 
-export type IncrementLikesResponse = z.infer<typeof IncrementLikesResponse>;
-export const IncrementLikesResponse = z.object({
-  recipeId: z.string(),
-  newLikes: z.number(),
+export type IngredientRequest = z.infer<typeof IngredientRequest>;
+export const IngredientRequest = z.object({
+  amount: z.number(),
+  unit: z.string(),
+  name: z.string(),
 });
 
-export type RecipeSummaryDto = z.infer<typeof RecipeSummaryDto>;
-export const RecipeSummaryDto = z.object({
-  id: z.string(),
+export type CreateRecipeRequest = z.infer<typeof CreateRecipeRequest>;
+export const CreateRecipeRequest = z.object({
   title: z.string(),
-  mealType: z.string(),
-});
-
-export type PageResponseRecipeSummaryDto = z.infer<
-  typeof PageResponseRecipeSummaryDto
->;
-export const PageResponseRecipeSummaryDto = z.object({
-  content: z.array(RecipeSummaryDto),
-  pageNumber: z.number(),
-  totalPages: z.number(),
-  hasNext: z.boolean(),
-  hasPrevious: z.boolean(),
-  meta: z.union([z.string(), z.undefined()]).optional(),
+  headline: z.string(),
+  preparationTime: z.union([z.number(), z.undefined()]).optional(),
+  cookTime: z.union([z.number(), z.undefined()]).optional(),
+  mealTypeId: z.string(),
+  categoryIds: z.array(z.string()),
+  instructions: z.array(z.string()),
+  ingredients: z.array(IngredientRequest),
+  image: z.string(),
 });
 
 export type CategoryDto = z.infer<typeof CategoryDto>;
 export const CategoryDto = z.object({
+  id: z.string(),
   type: z.string(),
   title: z.string(),
   description: z.string(),
   icon: z.string(),
 });
 
-export type RecipeDto = z.infer<typeof RecipeDto>;
-export const RecipeDto = z.object({
+export type ImageDto = z.infer<typeof ImageDto>;
+export const ImageDto = z.object({
   id: z.string(),
-  createdAt: z.string(),
-  userFullname: z.string(),
+  src: z.string(),
   title: z.string(),
-  headline: z.string(),
-  preparationTime: z.number(),
-  cookTime: z.number(),
-  categories: z.array(CategoryDto),
-  mealType: z.string(),
-  averageRating: z.number(),
-  likes: z.number(),
-});
-
-export type GetSearchDetailResponse = z.infer<typeof GetSearchDetailResponse>;
-export const GetSearchDetailResponse = z.object({
-  recipe: RecipeDto,
-});
-
-export type PageResponseRecipeDto = z.infer<typeof PageResponseRecipeDto>;
-export const PageResponseRecipeDto = z.object({
-  content: z.array(RecipeDto),
-  pageNumber: z.number(),
-  totalPages: z.number(),
-  hasNext: z.boolean(),
-  hasPrevious: z.boolean(),
-  meta: z.union([z.string(), z.undefined()]).optional(),
 });
 
 export type Instruction = z.infer<typeof Instruction>;
@@ -130,8 +103,65 @@ export const DetailedRecipeDto = z.object({
   mealType: z.string(),
   averageRating: z.number(),
   likes: z.number(),
+  image: ImageDto,
   instructions: z.array(Instruction),
   ingredients: z.array(Ingredient),
+});
+
+export type RecipeDto = z.infer<typeof RecipeDto>;
+export const RecipeDto = z.object({
+  id: z.string(),
+  createdAt: z.string(),
+  userFullname: z.string(),
+  title: z.string(),
+  headline: z.string(),
+  preparationTime: z.number(),
+  cookTime: z.number(),
+  categories: z.array(CategoryDto),
+  mealType: z.string(),
+  averageRating: z.number(),
+  likes: z.number(),
+  image: ImageDto,
+});
+
+export type IncrementLikesResponse = z.infer<typeof IncrementLikesResponse>;
+export const IncrementLikesResponse = z.object({
+  recipeId: z.string(),
+  newLikes: z.number(),
+});
+
+export type RecipeSummaryDto = z.infer<typeof RecipeSummaryDto>;
+export const RecipeSummaryDto = z.object({
+  id: z.string(),
+  mealType: z.string(),
+  title: z.string(),
+});
+
+export type PageResponseRecipeSummaryDto = z.infer<
+  typeof PageResponseRecipeSummaryDto
+>;
+export const PageResponseRecipeSummaryDto = z.object({
+  content: z.array(RecipeSummaryDto),
+  pageNumber: z.number(),
+  totalPages: z.number(),
+  hasNext: z.boolean(),
+  hasPrevious: z.boolean(),
+  meta: z.union([z.string(), z.undefined()]).optional(),
+});
+
+export type GetSearchDetailResponse = z.infer<typeof GetSearchDetailResponse>;
+export const GetSearchDetailResponse = z.object({
+  recipe: RecipeDto,
+});
+
+export type PageResponseRecipeDto = z.infer<typeof PageResponseRecipeDto>;
+export const PageResponseRecipeDto = z.object({
+  content: z.array(RecipeDto),
+  pageNumber: z.number(),
+  totalPages: z.number(),
+  hasNext: z.boolean(),
+  hasPrevious: z.boolean(),
+  meta: z.union([z.string(), z.undefined()]).optional(),
 });
 
 export type GetRecipeResponse = z.infer<typeof GetRecipeResponse>;
@@ -169,6 +199,18 @@ export const ExploreRecipeDto = z.object({
   id: z.string(),
   title: z.string(),
   mealType: z.string(),
+  image: ImageDto,
+});
+
+export type MealTypeDto = z.infer<typeof MealTypeDto>;
+export const MealTypeDto = z.object({
+  id: z.string().optional(),
+  name: z.string().optional(),
+});
+
+export type MeDto = z.infer<typeof MeDto>;
+export const MeDto = z.object({
+  fullname: z.string(),
 });
 
 export type get_GetFeedbacks = typeof get_GetFeedbacks;
@@ -213,6 +255,16 @@ export const post_SubscribeToNewsletter = {
     body: PostNewsletterRegistrationRequest,
   }),
   response: PostNewsletterRegistrationResponse,
+};
+
+export type post_CreateRecipe = typeof post_CreateRecipe;
+export const post_CreateRecipe = {
+  method: z.literal("POST"),
+  path: z.literal("/api/admin/recipe"),
+  parameters: z.object({
+    body: CreateRecipeRequest,
+  }),
+  response: z.unknown(),
 };
 
 export type patch_IncrementLikes = typeof patch_IncrementLikes;
@@ -338,6 +390,30 @@ export const get_GetExploreRecipes = {
   response: z.array(ExploreRecipeDto),
 };
 
+export type get_GetMealTypes = typeof get_GetMealTypes;
+export const get_GetMealTypes = {
+  method: z.literal("GET"),
+  path: z.literal("/api/admin/meal-types"),
+  parameters: z.never(),
+  response: z.unknown(),
+};
+
+export type get_GetMe = typeof get_GetMe;
+export const get_GetMe = {
+  method: z.literal("GET"),
+  path: z.literal("/api/admin/me"),
+  parameters: z.never(),
+  response: z.unknown(),
+};
+
+export type get_GetCategories = typeof get_GetCategories;
+export const get_GetCategories = {
+  method: z.literal("GET"),
+  path: z.literal("/api/admin/categories"),
+  parameters: z.never(),
+  response: z.unknown(),
+};
+
 // <EndpointByMethod>
 export const EndpointByMethod = {
   get: {
@@ -349,10 +425,14 @@ export const EndpointByMethod = {
     "/api/recipes/{recipeId}/ingredients": get_GetIngredients,
     "/api/recipes/{recipeId}/feedback": get_GetFeedback,
     "/api/recipes/{recipeId}/explore": get_GetExploreRecipes,
+    "/api/admin/meal-types": get_GetMealTypes,
+    "/api/admin/me": get_GetMe,
+    "/api/admin/categories": get_GetCategories,
   },
   post: {
     "/api/recipes/{recipeId}/feedbacks": post_AddFeedback,
     "/api/newsletter/subscribe": post_SubscribeToNewsletter,
+    "/api/admin/recipe": post_CreateRecipe,
   },
   patch: {
     "/api/recipes/{recipeId}/likes": patch_IncrementLikes,
