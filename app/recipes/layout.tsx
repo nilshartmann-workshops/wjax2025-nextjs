@@ -27,9 +27,7 @@ export default function RecipesLayout({ children }: RecipesLayoutProps) {
           </BreakingNews>
         </div>
       </RecipesHeader>
-      <main className={"flex flex-grow flex-col justify-center"}>
-        {children}
-      </main>
+      <main className={"flex flex-grow flex-col"}>{children}</main>
     </>
   );
 }

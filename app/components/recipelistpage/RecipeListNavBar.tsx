@@ -3,28 +3,24 @@ import { NavButtonBar } from "../NavButtonBar.tsx";
 import { OrderButton } from "@/app/components/recipelistpage/OrderButton.tsx";
 
 type RecipeListNavBarProps = {
-  currentSearchParams: Record<string, string>;
+  currentSearchParams: Promise<Record<string, string>>;
 };
 
-export default function RecipeListNavBar({
+export default async function RecipeListNavBar({
   currentSearchParams,
 }: RecipeListNavBarProps) {
+  const searchParams = await currentSearchParams;
+
   return (
     <NavButtonBar align={"right"}>
       <ButtonBar>
-        <OrderButton
-          currentSearchParams={currentSearchParams}
-          orderBy={undefined}
-        >
+        <OrderButton currentSearchParams={searchParams} orderBy={undefined}>
           Newest first
         </OrderButton>
-        <OrderButton
-          currentSearchParams={currentSearchParams}
-          orderBy={"likes"}
-        >
+        <OrderButton currentSearchParams={searchParams} orderBy={"likes"}>
           Most liked
         </OrderButton>
-        <OrderButton currentSearchParams={currentSearchParams} orderBy={"time"}>
+        <OrderButton currentSearchParams={searchParams} orderBy={"time"}>
           Shortest time
         </OrderButton>
       </ButtonBar>

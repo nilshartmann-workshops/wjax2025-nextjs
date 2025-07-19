@@ -20,7 +20,7 @@ export const showSkillChooser = true;
 export const enableTanstackQueryDevTools = false;
 
 /** number of recipes on /recipes */
-export const recipesPerPage = 3;
+export const recipesPerPage = 6;
 
 /** slowdown reading of /recipes */
 export const slowDown_GetRecipeList = 0;
