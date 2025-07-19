@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { RecipeSummaryDto } from "./RecipeSummaryDto";
 import { z } from "zod/v4";
+
+import { RecipeSummaryDto } from "./RecipeSummaryDto";
 
 export const PageResponseRecipeSummaryDto = z.object({
   get content() {

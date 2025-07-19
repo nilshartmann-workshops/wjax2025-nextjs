@@ -3,9 +3,10 @@
  * Do not edit manually.
  */
 
+import { z } from "zod/v4";
+
 import { PostNewsletterRegistrationRequest } from "./PostNewsletterRegistrationRequest";
 import { PostNewsletterRegistrationResponse } from "./PostNewsletterRegistrationResponse";
-import { z } from "zod/v4";
 
 export const SubscribeToNewsletterQueryParams = z
   .object({

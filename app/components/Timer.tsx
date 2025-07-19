@@ -1,9 +1,10 @@
 "use client";
-import { Input } from "./Input.tsx";
-import { Button } from "./Button.tsx";
 import React, { ChangeEvent, useEffect, useState } from "react";
-import { formatMinSeconds } from "./FormatMinuteDuration.tsx";
 import { twMerge } from "tailwind-merge";
+
+import { Button } from "./Button.tsx";
+import { formatMinSeconds } from "./FormatMinuteDuration.tsx";
+import { Input } from "./Input.tsx";
 
 type TimerState = {
   state: "running" | "finished";

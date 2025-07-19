@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { Feedback } from "./Feedback";
 import { z } from "zod/v4";
+
+import { Feedback } from "./Feedback";
 
 export const PostFeedbackResponse = z.object({
   get newFeedback() {

@@ -4,47 +4,47 @@
  */
 
 import {
-  AddFeedbackMutationRequest,
   AddFeedback200,
+  AddFeedbackMutationRequest,
   AddFeedbackMutationResponse,
   AddFeedbackPathParams,
   AddFeedbackQueryParams,
 } from "./AddFeedback";
 import {
   GetExploreRecipes200,
-  GetExploreRecipesQueryResponse,
   GetExploreRecipesPathParams,
   GetExploreRecipesQueryParams,
+  GetExploreRecipesQueryResponse,
 } from "./GetExploreRecipes";
 import {
   GetFeedback200,
-  GetFeedbackQueryResponse,
   GetFeedbackPathParams,
   GetFeedbackQueryParams,
+  GetFeedbackQueryResponse,
 } from "./GetFeedback";
 import {
   GetFeedbacks200,
-  GetFeedbacksQueryResponse,
   GetFeedbacksPathParams,
   GetFeedbacksQueryParams,
+  GetFeedbacksQueryResponse,
 } from "./GetFeedbacks";
 import {
   GetIngredients200,
-  GetIngredientsQueryResponse,
   GetIngredientsPathParams,
   GetIngredientsQueryParams,
+  GetIngredientsQueryResponse,
 } from "./GetIngredients";
 import {
   GetRecipe200,
-  GetRecipeQueryResponse,
   GetRecipePathParams,
   GetRecipeQueryParams,
+  GetRecipeQueryResponse,
 } from "./GetRecipe";
 import {
   GetSearchDetails200,
-  GetSearchDetailsQueryResponse,
   GetSearchDetailsPathParams,
   GetSearchDetailsQueryParams,
+  GetSearchDetailsQueryResponse,
 } from "./GetSearchDetails";
 import {
   IncrementLikes200,
@@ -54,13 +54,13 @@ import {
 } from "./IncrementLikes";
 import {
   Recipes200,
-  RecipesQueryResponse,
   RecipesQueryParams,
+  RecipesQueryResponse,
 } from "./Recipes";
-import { Search200, SearchQueryResponse, SearchQueryParams } from "./Search";
+import { Search200, SearchQueryParams, SearchQueryResponse } from "./Search";
 import {
-  SubscribeToNewsletterMutationRequest,
   SubscribeToNewsletter200,
+  SubscribeToNewsletterMutationRequest,
   SubscribeToNewsletterMutationResponse,
   SubscribeToNewsletterQueryParams,
 } from "./SubscribeToNewsletter";

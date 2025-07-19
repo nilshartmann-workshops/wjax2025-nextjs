@@ -1,6 +1,6 @@
+import { GetRecipeFeedbacksResponse } from "../api-types.ts";
 import { formatDate } from "../format-date.ts";
 import { RatingStars } from "../RatingStars.tsx";
-import { GetRecipeFeedbacksResponse } from "../api-types.ts";
 
 type FeedbackListProps = {
   feedbackPromise: Promise<GetRecipeFeedbacksResponse>;

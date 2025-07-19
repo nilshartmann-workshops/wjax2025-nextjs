@@ -1,6 +1,7 @@
 "use client";
-import { formatMinuteDuration } from "../FormatMinuteDuration";
 import { useSkillContext } from "@/app/components/SkillContext.tsx";
+
+import { formatMinuteDuration } from "../FormatMinuteDuration";
 
 type CookingTimeProps = {
   cookTime: number;

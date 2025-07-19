@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { GetSearchDetailResponse } from "./GetSearchDetailResponse";
 import { z } from "zod/v4";
+
+import { GetSearchDetailResponse } from "./GetSearchDetailResponse";
 
 export const GetSearchDetailsPathParams = z.object({
   recipeId: z.string(),

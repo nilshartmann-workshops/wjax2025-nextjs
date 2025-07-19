@@ -1,14 +1,16 @@
-import { RecipeBanner } from "./RecipeBanner.tsx";
-import { CookingTime } from "./CookingTime.tsx";
-import { Instructions } from "./Instructions.tsx";
 import { Suspense } from "react";
-import LoadingIndicator from "../LoadingIndicator.tsx";
-import { AddFeedbackForm } from "./FeedbackForm.tsx";
-import { DetailedRecipeDto, GetRecipeFeedbacksResponse } from "../api-types.ts";
-import { Sidebar } from "@/app/components/Sidebar.tsx";
+
 import { H2 } from "@/app/components/Heading.tsx";
-import IngredientsSection from "@/app/components/recipepage/IngredientsSection.tsx";
 import FeedbackList from "@/app/components/recipepage/FeedbackList.tsx";
+import IngredientsSection from "@/app/components/recipepage/IngredientsSection.tsx";
+import { Sidebar } from "@/app/components/Sidebar.tsx";
+
+import { DetailedRecipeDto, GetRecipeFeedbacksResponse } from "../api-types.ts";
+import LoadingIndicator from "../LoadingIndicator.tsx";
+import { CookingTime } from "./CookingTime.tsx";
+import { AddFeedbackForm } from "./FeedbackForm.tsx";
+import { Instructions } from "./Instructions.tsx";
+import { RecipeBanner } from "./RecipeBanner.tsx";
 
 type RecipePageContentProps = {
   recipe: DetailedRecipeDto;

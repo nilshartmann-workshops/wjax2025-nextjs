@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { PageResponseRecipeSummaryDto } from "./PageResponseRecipeSummaryDto";
 import { z } from "zod/v4";
+
+import { PageResponseRecipeSummaryDto } from "./PageResponseRecipeSummaryDto";
 
 export const SearchQueryParams = z.object({
   search: z.string(),

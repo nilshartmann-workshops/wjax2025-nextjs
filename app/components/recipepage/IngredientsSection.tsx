@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+
 import { Ingredient } from "@/app/components/api-types.ts";
-import IngredientList from "@/app/components/recipepage/IngredientsList.tsx";
 import IconButton from "@/app/components/recipepage/IconButton.tsx";
+import IngredientList from "@/app/components/recipepage/IngredientsList.tsx";
 
 type IngredientsProps = {
   ingredients: Ingredient[];

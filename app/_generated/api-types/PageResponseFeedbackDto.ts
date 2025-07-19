@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { FeedbackDto } from "./FeedbackDto";
 import { z } from "zod/v4";
+
+import { FeedbackDto } from "./FeedbackDto";
 
 export const PageResponseFeedbackDto = z.object({
   get content() {

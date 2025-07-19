@@ -1,8 +1,7 @@
+import { fetchRecipes } from "@/app/components/queries-neu.ts";
 import RecipeList from "@/app/components/recipelistpage/RecipeList.tsx";
-import { H1 } from "@/app/components/Heading.tsx";
 import RecipeListNavBar from "@/app/components/recipelistpage/RecipeListNavBar.tsx";
 import RecipeListPaginationBar from "@/app/components/recipelistpage/RecipeListPaginationBar.tsx";
-import { fetchRecipes } from "@/app/components/queries-neu.ts";
 
 type RecipeListPageProps = {
   searchParams: Promise<{

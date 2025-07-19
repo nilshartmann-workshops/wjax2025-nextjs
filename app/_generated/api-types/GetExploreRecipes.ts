@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { ExploreRecipeDto } from "./ExploreRecipeDto";
 import { z } from "zod/v4";
+
+import { ExploreRecipeDto } from "./ExploreRecipeDto";
 
 export const GetExploreRecipesPathParams = z.object({
   recipeId: z.string(),

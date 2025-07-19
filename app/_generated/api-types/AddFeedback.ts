@@ -3,9 +3,10 @@
  * Do not edit manually.
  */
 
+import { z } from "zod/v4";
+
 import { PostFeedbackRequest } from "./PostFeedbackRequest";
 import { PostFeedbackResponse } from "./PostFeedbackResponse";
-import { z } from "zod/v4";
 
 export const AddFeedbackPathParams = z.object({
   recipeId: z.string(),

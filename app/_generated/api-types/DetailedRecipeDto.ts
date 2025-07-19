@@ -3,11 +3,12 @@
  * Do not edit manually.
  */
 
+import { z } from "zod/v4";
+
 import { CategoryDto } from "./CategoryDto";
 import { ImageDto } from "./ImageDto";
 import { Ingredient } from "./Ingredient";
 import { Instruction } from "./Instruction";
-import { z } from "zod/v4";
 
 export const DetailedRecipeDto = z.object({
   get categories() {

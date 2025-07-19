@@ -1,8 +1,9 @@
 "use client";
-import PaginationBar from "@/app/components/PaginationBar.tsx";
-import { PageButton } from "@/app/components/Button.tsx";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
+
+import { PageButton } from "@/app/components/Button.tsx";
+import PaginationBar from "@/app/components/PaginationBar.tsx";
 
 type RecipeListPaginationBarProps = {
   pageable: {

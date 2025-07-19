@@ -1,9 +1,10 @@
 "use client";
 
-import { twMerge } from "tailwind-merge";
-import { LikeLoadingIndicator } from "@/app/components/LoadingIndicator.tsx";
-import LikeIcon from "@/app/components/LikeIcon.tsx";
 import { useFormStatus } from "react-dom";
+import { twMerge } from "tailwind-merge";
+
+import LikeIcon from "@/app/components/LikeIcon.tsx";
+import { LikeLoadingIndicator } from "@/app/components/LoadingIndicator.tsx";
 
 type LikeButtonProps = {
   likes: number;

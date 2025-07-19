@@ -1,4 +1,5 @@
 import { ReactNode } from "react";
+
 import { H2 } from "@/app/components/Heading.tsx";
 
 type SidebarBoxProps = {

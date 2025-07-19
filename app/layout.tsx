@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
 import "./globals.css";
-import RecipifyQueryProvider from "@/app/query-provider.tsx";
-import GlobalNavBar from "@/app/components/layout/GlobalNavBar.tsx";
-import { NewsletterRegistration } from "@/app/components/layout/NewsletterRegistration.tsx";
-import Footer from "@/app/components/layout/Footer.tsx";
+
+import type { Metadata } from "next";
 import Link from "next/link";
+
+import Footer from "@/app/components/layout/Footer.tsx";
+import { NewsletterRegistration } from "@/app/components/layout/NewsletterRegistration.tsx";
 import { SkillContextProvider } from "@/app/components/SkillContext.tsx";
 
 export const metadata: Metadata = {

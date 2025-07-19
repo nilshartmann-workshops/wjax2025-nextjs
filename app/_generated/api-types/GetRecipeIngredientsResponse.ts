@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { Ingredient } from "./Ingredient";
 import { z } from "zod/v4";
+
+import { Ingredient } from "./Ingredient";
 
 export const GetRecipeIngredientsResponse = z.object({
   id: z.string(),

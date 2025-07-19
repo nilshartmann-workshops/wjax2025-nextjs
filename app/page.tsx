@@ -1,6 +1,7 @@
-import { H1 } from "@/app/components/Heading.tsx";
-import { Button } from "@/app/components/Button.tsx";
 import Link from "next/link";
+
+import { Button } from "@/app/components/Button.tsx";
+import { H1 } from "@/app/components/Heading.tsx";
 
 export default function LandingPage() {
   return (

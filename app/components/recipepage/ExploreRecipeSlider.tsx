@@ -2,8 +2,6 @@
 
 import { ReactNode, use, useState } from "react";
 
-import { ExploreRecipeDto } from "@/app/components/api-types.ts";
-import ExploreRecipeBox from "@/app/components/recipepage/ExploreRecipeBox.tsx";
 import { ArrowButton } from "@/app/components/Button.tsx";
 
 type ExploreRecipesProps = {

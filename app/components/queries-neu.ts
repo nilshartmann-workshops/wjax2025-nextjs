@@ -1,4 +1,14 @@
 import _base_ky, { HTTPError } from "ky";
+
+import {
+  AddFeedbackMutationResponse,
+  GetExploreRecipesQueryResponse,
+  GetRecipeFeedbacksResponse,
+  GetRecipeQueryResponse,
+  IncrementLikesMutationResponse,
+  PageResponseRecipeDto,
+} from "@/app/_generated";
+import { NewFeedback } from "@/app/components/api-types.ts";
 import {
   recipesPerPage,
   slowDown_AddFeedback,
@@ -9,15 +19,6 @@ import {
   slowDown_IncreaseLikes,
   slowDown_SubscribeNewsletter,
 } from "@/app/demo-config.tsx";
-import {
-  AddFeedbackMutationResponse,
-  GetExploreRecipesQueryResponse,
-  GetRecipeFeedbacksResponse,
-  GetRecipeQueryResponse,
-  IncrementLikesMutationResponse,
-  PageResponseRecipeDto,
-} from "@/app/_generated";
-import { NewFeedback } from "@/app/components/api-types.ts";
 
 const runningOnServer = () => typeof window === "undefined";
 

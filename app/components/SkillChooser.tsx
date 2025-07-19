@@ -1,7 +1,7 @@
 "use client";
 
-import { useSkillContext } from "@/app/components/SkillContext.tsx";
 import { ArrowButton } from "@/app/components/Button.tsx";
+import { useSkillContext } from "@/app/components/SkillContext.tsx";
 
 const skills: Record<number, string> = {
   1: "Microwave Master",

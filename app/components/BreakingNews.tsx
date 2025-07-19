@@ -1,8 +1,8 @@
 "use client";
 import { ReactNode, useState } from "react";
 import { twMerge } from "tailwind-merge";
+
 import { Marquee } from "@/app/components/Marquee.tsx";
-import { showBreakingNews } from "@/app/demo-config.tsx";
 
 interface BreakingNewsProps {
   children: ReactNode;

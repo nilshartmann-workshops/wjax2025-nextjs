@@ -1,7 +1,9 @@
+import Link from "next/link";
+
+import { RecipeCategories } from "@/app/components/RecipeCategories.tsx";
+
 import { RecipeDto } from "../api-types.ts";
 import { H1 } from "../Heading.tsx";
-import Link from "next/link";
-import { RecipeCategories } from "@/app/components/RecipeCategories.tsx";
 
 type RecipeCardProps = {
   recipe: RecipeDto;

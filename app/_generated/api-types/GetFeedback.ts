@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { PageResponseFeedbackDto } from "./PageResponseFeedbackDto";
 import { z } from "zod/v4";
+
+import { PageResponseFeedbackDto } from "./PageResponseFeedbackDto";
 
 export const GetFeedbackPathParams = z.object({
   recipeId: z.string(),

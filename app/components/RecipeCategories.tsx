@@ -1,7 +1,7 @@
-import { RecipeDto } from "./api-types.ts";
-import { formatMinuteDuration } from "./FormatMinuteDuration.tsx";
 import { LikesWidget } from "@/app/components/LikesWidget.tsx";
 import OverallTime from "@/app/components/OverallTime.tsx";
+
+import { RecipeDto } from "./api-types.ts";
 
 type RecipeCategoriesProps = {
   recipe: RecipeDto;

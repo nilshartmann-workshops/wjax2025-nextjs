@@ -1,5 +1,6 @@
-import { RecipeDto } from "@/app/components/api-types.ts";
 import { revalidatePath } from "next/cache";
+
+import { RecipeDto } from "@/app/components/api-types.ts";
 import LikeButton from "@/app/components/LikeButton.tsx";
 import { saveLike } from "@/app/components/queries-neu.ts";
 

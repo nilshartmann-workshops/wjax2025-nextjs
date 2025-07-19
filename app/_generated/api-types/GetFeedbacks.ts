@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { GetRecipeFeedbacksResponse } from "./GetRecipeFeedbacksResponse";
 import { z } from "zod/v4";
+
+import { GetRecipeFeedbacksResponse } from "./GetRecipeFeedbacksResponse";
 
 export const GetFeedbacksPathParams = z.object({
   recipeId: z.string(),

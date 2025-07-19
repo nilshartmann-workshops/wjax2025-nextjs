@@ -1,8 +1,8 @@
 import { ReactNode } from "react";
+
 import RecipesHeader from "@/app/components/layout/RecipesHeader.tsx";
-import { Timer } from "@/app/components/Timer.tsx";
-import BreakingNews from "@/app/components/BreakingNews.tsx";
 import SkillChooser from "@/app/components/SkillChooser.tsx";
+import { Timer } from "@/app/components/Timer.tsx";
 import { showSkillChooser } from "@/app/demo-config.tsx";
 
 type RecipesLayoutProps = {

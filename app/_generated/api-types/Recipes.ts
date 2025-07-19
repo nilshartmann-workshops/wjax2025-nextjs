@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { PageResponseRecipeDto } from "./PageResponseRecipeDto";
 import { z } from "zod/v4";
+
+import { PageResponseRecipeDto } from "./PageResponseRecipeDto";
 
 export const RecipesQueryParams = z
   .object({

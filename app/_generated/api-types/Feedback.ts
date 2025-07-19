@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { ApprovalStatus } from "./ApprovalStatus";
 import { z } from "zod/v4";
+
+import { ApprovalStatus } from "./ApprovalStatus";
 
 export const Feedback = z.object({
   get approvalStatus() {

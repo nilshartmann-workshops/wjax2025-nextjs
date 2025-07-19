@@ -1,7 +1,7 @@
-import { H1 } from "../Heading.tsx";
-
-import { ReactNode } from "react";
 import Link from "next/link";
+import { ReactNode } from "react";
+
+import { H1 } from "../Heading.tsx";
 
 type RecipesHeaderProps = {
   children?: ReactNode;

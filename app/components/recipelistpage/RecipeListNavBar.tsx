@@ -1,6 +1,7 @@
+import { OrderButton } from "@/app/components/recipelistpage/OrderButton.tsx";
+
 import ButtonBar from "../ButtonBar.tsx";
 import { NavButtonBar } from "../NavButtonBar.tsx";
-import { OrderButton } from "@/app/components/recipelistpage/OrderButton.tsx";
 
 type RecipeListNavBarProps = {
   currentSearchParams: Promise<Record<string, string>>;

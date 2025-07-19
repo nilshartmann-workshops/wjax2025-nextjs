@@ -1,11 +1,13 @@
 "use client";
 
-import { Input } from "../Input.tsx";
-import { Button } from "../Button.tsx";
 import React, { useState, useTransition } from "react";
-import { subscribeToNewsletter } from "@/app/components/recipify-actions.ts";
+
 import LoadingIndicator from "@/app/components/LoadingIndicator.tsx";
+import { subscribeToNewsletter } from "@/app/components/recipify-actions.ts";
 import RecipifyIcon from "@/app/components/RecipifyIcon.tsx";
+
+import { Button } from "../Button.tsx";
+import { Input } from "../Input.tsx";
 
 //⚠️ Diese Komponente funktioniert nur, wenn
 //   JavaScript eingeschaltet ist

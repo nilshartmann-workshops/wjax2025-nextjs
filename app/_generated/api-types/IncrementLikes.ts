@@ -3,8 +3,9 @@
  * Do not edit manually.
  */
 
-import { IncrementLikesResponse } from "./IncrementLikesResponse";
 import { z } from "zod/v4";
+
+import { IncrementLikesResponse } from "./IncrementLikesResponse";
 
 export const IncrementLikesPathParams = z.object({
   recipeId: z.string(),

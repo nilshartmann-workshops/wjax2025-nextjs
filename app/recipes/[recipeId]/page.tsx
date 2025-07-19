@@ -1,18 +1,18 @@
 import { notFound } from "next/navigation";
-
-import RecipePageLayout from "@/app/components/recipepage/RecipePageLayout.tsx";
-import { SidebarBox } from "@/app/components/SidebarBox.tsx";
-import ExploreRecipeSlider from "@/app/components/recipepage/ExploreRecipeSlider.tsx";
 import { Suspense } from "react";
+
 import LoadingIndicator from "@/app/components/LoadingIndicator.tsx";
-import ExploreRecipeBox from "@/app/components/recipepage/ExploreRecipeBox.tsx";
-import FeedbackList from "@/app/components/recipepage/FeedbackList.tsx";
-import { AddFeedbackForm } from "@/app/components/recipepage/FeedbackForm.tsx";
 import {
   fetchExploreRecipes,
   fetchFeedback,
   fetchRecipe,
 } from "@/app/components/queries-neu.ts";
+import ExploreRecipeBox from "@/app/components/recipepage/ExploreRecipeBox.tsx";
+import ExploreRecipeSlider from "@/app/components/recipepage/ExploreRecipeSlider.tsx";
+import { AddFeedbackForm } from "@/app/components/recipepage/FeedbackForm.tsx";
+import FeedbackList from "@/app/components/recipepage/FeedbackList.tsx";
+import RecipePageLayout from "@/app/components/recipepage/RecipePageLayout.tsx";
+import { SidebarBox } from "@/app/components/SidebarBox.tsx";
 
 // -----------------------
 //  rpage

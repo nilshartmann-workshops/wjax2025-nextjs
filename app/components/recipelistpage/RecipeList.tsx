@@ -1,6 +1,5 @@
 import { PageResponseRecipeDto } from "@/app/components/api-types.ts";
 import RecipeCard from "@/app/components/recipelistpage/RecipeCard.tsx";
-import RecipeListPaginationBar from "@/app/components/recipelistpage/RecipeListPaginationBar.tsx";
 
 type RecipeListProps = {
   recipes: PageResponseRecipeDto;

@@ -1,7 +1,8 @@
 "use client";
-import { Button, CheckLabel } from "@/app/components/Button.tsx";
 import Link from "next/link";
 import { ReactNode } from "react";
+
+import { Button, CheckLabel } from "@/app/components/Button.tsx";
 
 type OrderButtonProps = {
   children: ReactNode;
