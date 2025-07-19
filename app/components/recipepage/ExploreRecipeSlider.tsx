@@ -30,9 +30,9 @@ export default function ExploreRecipeSlider({
   };
 
   return (
-    <div className={"transform"}>
+    <div className={"relative transform"}>
       <button
-        className={"absolute left-2 top-2 z-10"}
+        className={"absolute top-2 left-2 z-10"}
         onClick={() => handleClick(-1)}
       >
         <ArrowButton direction={"left"} />
@@ -40,7 +40,7 @@ export default function ExploreRecipeSlider({
       {recipe}
       <button
         onClick={() => handleClick(+1)}
-        className={"absolute right-2 top-2"}
+        className={"absolute top-2 right-2"}
       >
         <ArrowButton direction={"right"} />
       </button>

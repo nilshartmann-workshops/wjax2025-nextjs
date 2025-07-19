@@ -30,9 +30,7 @@ export function NewsletterRegistration() {
   const saveDisabled = email.length < 1 || isRequestRunning;
 
   return (
-    <div
-      className={"max-w-1/4 flex items-center space-x-4 pe-2 ps-2 font-barlow"}
-    >
+    <div className={"font-barlow flex items-center space-x-4 ps-2 pe-2"}>
       <div>Don't miss new recipes. Subscribe to newsletter</div>
       <div className={"max-w-64"}>
         <Input

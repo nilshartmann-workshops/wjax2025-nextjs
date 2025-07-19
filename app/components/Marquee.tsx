@@ -29,7 +29,7 @@ export function Marquee({
   return (
     <div
       className={twMerge(
-        "group flex gap-[1rem] overflow-hidden",
+        "group flex gap-4 overflow-hidden",
         direction === "left" ? "flex-row" : "flex-col",
         className,
       )}
@@ -53,7 +53,7 @@ export function Marquee({
           <div
             key={i}
             className={twMerge(
-              "flex shrink-0 justify-around gap-[1rem] [--gap:1rem]",
+              "flex shrink-0 justify-around gap-4 [--gap:1rem]",
               direction === "left"
                 ? "animate-marquee-left flex-row"
                 : "animate-marquee-up flex-col",

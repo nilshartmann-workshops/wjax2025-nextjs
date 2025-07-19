@@ -6,8 +6,6 @@ type SidebarProps = {
 
 export function Sidebar({ children }: SidebarProps) {
   return (
-    <div className={"border-1 mt-8 w-full space-y-8 rounded-2xl bg-goldgray"}>
-      {children}
-    </div>
+    <div className={"mt-8 mb-8 flex w-full flex-col gap-y-8"}>{children}</div>
   );
 }

@@ -142,7 +142,7 @@ export function Timer() {
       onMouseEnter={() => handleExpand(true)}
       onMouseLeave={() => handleExpand(false)}
       className={twMerge(
-        "max-w-1/4 flex items-center rounded bg-white pe-2 ps-2 font-barlow",
+        "font-barlow flex items-center rounded-sm bg-white ps-2 pe-2",
         timer?.state === "finished" && "bg-green",
       )}
     >
@@ -168,8 +168,8 @@ export function Timer() {
                   {...activationProps}
                 />
               </div>
-              <span className={"me-2 ms-1"}>{" min "}</span>
-              <div className={"me-2 ms-2"}>
+              <span className={"ms-1 me-2"}>{" min "}</span>
+              <div className={"ms-2 me-2"}>
                 <Button disabled={!buttonEnabled}>
                   <button
                     onClick={onStartTimer}
@@ -187,7 +187,7 @@ export function Timer() {
               <div className={"me-2 w-8 font-bold text-gray-500"}>
                 {formatMinSeconds(timer?.timeRemaining || 0)}
               </div>
-              <div className={"me-2 ms-2"}>
+              <div className={"ms-2 me-2"}>
                 <Button disabled={!buttonEnabled}>
                   <button onClick={onCancelTimer} name={"cancelBtn"}>
                     Cancel
@@ -201,7 +201,7 @@ export function Timer() {
               <div className={"me-2 w-8 font-bold text-white"}>
                 {formatMinSeconds(time.time * 60)}
               </div>
-              <div className={"me-2 ms-2"}>
+              <div className={"ms-2 me-2"}>
                 <Button disabled={!buttonEnabled}>
                   <button onClick={onCancelTimer} name={"resetBtn"}>
                     Reset

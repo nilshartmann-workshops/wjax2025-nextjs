@@ -14,20 +14,21 @@ export default function RecipesLayout({ children }: RecipesLayoutProps) {
     <>
       <RecipesHeader>
         {showSkillChooser && <SkillChooser />}
-        <div
-          className={
-            "max-w-80 rounded-lg bg-goldgray/70 p-4 hover:bg-goldgray/80"
-          }
-        >
-          <BreakingNews>
-            Chef’s tip of the day: Master the art of seasoning. +++ Explore our
-            latest collection of vegetarian recipes +++ Now trending:
-            Plant-based meals everyone will love +++ Newest dishes to impress at
-            your next dinner party
-          </BreakingNews>
-        </div>
+        {/*<div*/}
+        {/*  className={*/}
+        {/*    "bg-goldgray/70 hover:bg-goldgray/80 max-w-80 rounded-lg p-4"*/}
+        {/*  }*/}
+        {/*>*/}
+        {/*  <BreakingNews>*/}
+        {/*    Chef’s tip of the day: Master the art of seasoning. +++ Explore our*/}
+        {/*    latest collection of vegetarian recipes +++ Now trending:*/}
+        {/*    Plant-based meals everyone will love +++ Newest dishes to impress at*/}
+        {/*    your next dinner party*/}
+        {/*  </BreakingNews>*/}
+        {/*</div>*/}
+        <Timer />
       </RecipesHeader>
-      <main className={"flex flex-grow flex-col"}>{children}</main>
+      <main className={"flex grow flex-col"}>{children}</main>
     </>
   );
 }

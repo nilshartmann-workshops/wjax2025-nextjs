@@ -5,5 +5,5 @@ type StaticPageLayoutProps = {
 };
 
 export default function StaticPageLayout({ children }: StaticPageLayoutProps) {
-  return <div className={"container mx-auto flex-grow"}>{children}</div>;
+  return <div className={"container mx-auto grow"}>{children}</div>;
 }

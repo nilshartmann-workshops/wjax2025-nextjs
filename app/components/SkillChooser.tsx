@@ -27,7 +27,7 @@ export default function SkillChooser() {
   return (
     <div
       className={
-        "flex min-w-[26rem] max-w-[26rem] rounded-lg bg-goldgray/70 p-4 hover:bg-goldgray/80"
+        "bg-goldgray/70 hover:bg-goldgray/80 flex max-w-104 min-w-104 rounded-lg px-4 py-2"
       }
     >
       <div className={"flex w-full items-center justify-between gap-x-2"}>

@@ -11,7 +11,7 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
   return (
     <div
       className={
-        "h-full transform rounded border border-gray-200 bg-white p-4 shadow-lg transition-all duration-500 ease-in-out hover:drop-shadow-2xl"
+        "h-full transform rounded-sm border border-gray-200 bg-white p-4 shadow-lg transition-all duration-500 ease-in-out hover:drop-shadow-2xl"
       }
     >
       <div className={"flex flex-col justify-between"}>
@@ -19,7 +19,7 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
           <Link prefetch={false} href={`/recipes/${recipe.id}`}>
             <div className={"overflow-hidden"}>
               <img
-                className="mb-2 h-48 max-h-full w-full max-w-full transform rounded object-cover transition-all duration-500 ease-in-out hover:scale-110"
+                className="mb-2 h-48 max-h-full w-full max-w-full transform rounded-sm object-cover transition-all duration-500 ease-in-out hover:scale-110"
                 src={recipe.image.src}
                 alt={recipe.image.title}
               />

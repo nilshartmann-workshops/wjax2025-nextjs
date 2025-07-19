@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function LandingPage() {
   return (
     <main
-      className={"min-w-screen flex-grow bg-cover"}
+      className={"min-w-screen grow bg-cover"}
       style={{
         backgroundImage:
           "radial-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0)), url('/assets/images/landing-page.png')",

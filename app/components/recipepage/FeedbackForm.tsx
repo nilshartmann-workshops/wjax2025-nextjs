@@ -69,7 +69,7 @@ function FeedbackForm({
             disabled={formDisabled}
             name={"commenter"}
             className={
-              "rounded-lg border-gray-300 pb-6 pt-6 hover:outline hover:outline-orange_2 focus:outline focus:outline-orange_2"
+              "rounded-lg border-gray-300 pb-6 pt-6 hover:outline-solid hover:outline-orange_2 focus:outline-solid focus:outline-orange_2"
             }
           />
         </div>
@@ -90,7 +90,7 @@ function FeedbackForm({
             rows={4}
             name={"comment"}
             className={
-              "rounded-lg border-gray-300 pb-6 pt-3 focus:outline focus:outline-orange_2"
+              "rounded-lg border-gray-300 pb-6 pt-3 focus:outline-solid focus:outline-orange_2"
             }
             onChange={(e) => setCommentLength(e.target.value.length)}
             disabled={formDisabled}

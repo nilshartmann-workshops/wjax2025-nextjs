@@ -12,16 +12,11 @@ export default function ExploreRecipeBox({ recipe }: ExploreRecipeBoxProps) {
   console.log("ExploreRecipeBox", new Date().toLocaleTimeString());
 
   return (
-    <div
-      className={"border-teal rounded-lg"}
-      style={{
-        "--recipe-bg-image": `url('${recipe.image.src}')`,
-      }}
-    >
+    <div className={"border-teal rounded-lg"}>
       <div className={"transform"}>
-        <div className={"overflow-hidden"}>
+        <div className={"relative overflow-hidden"}>
           <img
-            className="h-48 max-h-full w-full max-w-full transform rounded object-cover"
+            className="h-48 max-h-full w-full max-w-full transform rounded-sm object-cover"
             src={recipe.image.src}
             alt={recipe.image.title}
           />

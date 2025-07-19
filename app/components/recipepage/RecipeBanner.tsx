@@ -11,10 +11,10 @@ export function RecipeBanner({ recipe }: RecipeBannerProps) {
   return (
     <div
       style={{
-        "--recipe-bg-image": `url('${recipe.image}')`,
+        "--recipe-bg-image": `url('${recipe.image.src}')`,
       }}
     >
-      <div className={`recipify-header-wrap pb-12 pe-8 ps-8 pt-12`}>
+      <div className={`recipify-header-wrap ps-8 pe-8 pt-12 pb-12`}>
         <div
           className={
             "container mx-auto flex flex-col-reverse md:flex-row md:space-x-8"
@@ -26,16 +26,16 @@ export function RecipeBanner({ recipe }: RecipeBannerProps) {
                 <div className={"flex justify-between"}>
                   <p
                     className={
-                      "font-space text-sm font-medium uppercase tracking-[2px] text-red"
+                      "font-space text-red text-sm font-medium tracking-[2px] uppercase"
                     }
                   >
                     {recipe.mealType}
                   </p>
                 </div>
-                <h1 className={"mb-4 mt-4 font-space text-5xl font-bold"}>
+                <h1 className={"font-space mt-4 mb-4 text-5xl font-bold"}>
                   {recipe.title}
                 </h1>
-                <p className={"text mt-2 font-inter text-gray-500"}>
+                <p className={"text font-inter mt-2 text-gray-500"}>
                   {recipe.headline}
                 </p>
               </div>
@@ -49,7 +49,7 @@ export function RecipeBanner({ recipe }: RecipeBannerProps) {
           <div className={"md:w-1/2"}>
             <div className={"overflow-hidden"}>
               <img
-                className="w-full transform rounded object-cover transition-all duration-1000 ease-in-out hover:scale-125 sm:mt-4 sm:max-h-80 md:mt-0"
+                className="w-full transform rounded-sm object-cover transition-all duration-1000 ease-in-out hover:scale-125 sm:mt-4 sm:max-h-80 md:mt-0"
                 src={recipe.image.src}
                 alt={recipe.image.title}
               />

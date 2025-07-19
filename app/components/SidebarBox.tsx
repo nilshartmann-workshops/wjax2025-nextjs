@@ -8,7 +8,7 @@ type SidebarBoxProps = {
 
 export function SidebarBox({ title, children }: SidebarBoxProps) {
   return (
-    <div className={"border-1 mt-4 w-full rounded-2xl bg-goldgray px-4 py-8"}>
+    <div className={"bg-goldgray w-full rounded-2xl px-4 py-8"}>
       <div className={"mb-8 flex justify-center"}>
         <H2>{title}</H2>
       </div>
