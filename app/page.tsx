@@ -11,8 +11,8 @@ export default function LandingPage() {
           "radial-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0)), url('/assets/images/landing-page.png')",
       }}
     >
-      <div className="px-4 pt-32 text-center font-space font-bold">
-        <div className="mx-auto inline-block max-w-4xl bg-white p-2 pb-4 text-8xl text-red">
+      <div className="font-space px-4 pt-32 text-center font-bold">
+        <div className="text-red mx-auto inline-block max-w-4xl bg-white p-2 pb-4 text-8xl">
           Recipify
         </div>
 
@@ -24,16 +24,16 @@ export default function LandingPage() {
           >
             Recipes for{" "}
             <span className="text-primary relative whitespace-nowrap">
-              <span className="relative text-red">hungry devs</span>
+              <span className="text-red relative">hungry devs</span>
             </span>
             .
           </div>
         </H1>
-        <div className="mx-auto mt-10 max-w-2xl bg-white p-2 pb-3 font-barlow text-lg font-normal tracking-wide">
+        <div className="font-barlow mx-auto mt-10 max-w-2xl bg-white p-2 pb-3 text-lg font-normal tracking-wide">
           <p>There are a lot of cooking and recipe apps.</p>
           <p>
             But only this one is boiled with modern{" "}
-            <span className="relative text-red">frontend and backend</span>{" "}
+            <span className="text-red relative">frontend and backend</span>{" "}
             ingredients.
           </p>
         </div>

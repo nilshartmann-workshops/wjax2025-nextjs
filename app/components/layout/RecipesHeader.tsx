@@ -18,7 +18,7 @@ export default function RecipesHeader({ children }: RecipesHeaderProps) {
       >
         <div className={"container mx-auto"}>
           <div className={"flex h-full items-center justify-between"}>
-            <div className={"flex items-center font-space font-bold text-red"}>
+            <div className={"font-space text-red flex items-center font-bold"}>
               <H1 className={"inline-block bg-white p-2 pb-3 text-4xl"}>
                 <Link href={"/recipes"} className={"hover:underline"}>
                   Recipify

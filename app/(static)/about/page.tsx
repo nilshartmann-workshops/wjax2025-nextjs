@@ -5,7 +5,7 @@ export default function AboutPageContent() {
     <>
       <H1>About Recipify</H1>
 
-      <article className={"space-y-8 font-inter text-gray-600"}>
+      <article className={"font-inter space-y-8 text-gray-600"}>
         <p>Welcome to our Cooking Recipe web application!</p>
 
         <p>

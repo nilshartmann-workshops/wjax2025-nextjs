@@ -1,7 +1,7 @@
 "use server";
 
-import { saveLike } from "@/app/components/queries.ts";
 import { revalidatePath } from "next/cache";
+import { saveLike } from "@/app/components/queries-neu.ts";
 
 type LikeActionState = {
   recipeId: string;

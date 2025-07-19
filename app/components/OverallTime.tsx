@@ -11,7 +11,7 @@ export default function OverallTime({
 }: OverallTimeProps) {
   const userPreparationTime = useSkillContext().calculateTime(preparationTime);
   return (
-    <p className="me-2 inline-block rounded-sm border border-green bg-white p-2 text-[15px] text-green">
+    <p className="border-green text-green me-2 inline-block rounded-sm border bg-white p-2 text-[15px]">
       <i className="fa-regular fa-clock mr-2"></i>
       {formatMinuteDuration(cookTime + userPreparationTime)}
     </p>

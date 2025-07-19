@@ -22,7 +22,7 @@ export default function RecipePageContent({
   return (
     <div>
       <RecipeBanner recipe={recipe} />
-      <div className={"container mx-auto mb-8 mt-8 md:flex md:space-x-12"}>
+      <div className={"container mx-auto mt-8 mb-8 md:flex md:space-x-12"}>
         <div className={"md:w-2/3"}>
           <CookingTime
             cookTime={recipe.cookTime}

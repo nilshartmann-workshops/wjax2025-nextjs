@@ -4,7 +4,7 @@ export default function PrivacyPageContent() {
   return (
     <>
       <H1>Privacy Policy</H1>
-      <article className={"space-y-8 font-inter text-gray-600"}>
+      <article className={"font-inter space-y-8 text-gray-600"}>
         <p>
           Your privacy is important to us. It is our policy to respect your
           privacy regarding any information we may collect from you across our

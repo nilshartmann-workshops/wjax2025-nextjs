@@ -1,20 +1,9 @@
 "use server";
 
-import {
-  fetchFromApi,
-  getEndpointConfig,
-} from "@/app/components/fetch-from-api.ts";
-import { slowDown_SubscribeNewsletter } from "@/app/demo-config.tsx";
+import { postSubscribeToNewsletter } from "@/app/components/queries-neu.ts";
 
 export async function subscribeToNewsletter(email: string) {
-  await fetchFromApi(getEndpointConfig("post", "/api/newsletter/subscribe"), {
-    body: {
-      email,
-    },
-    query: {
-      slowdown: slowDown_SubscribeNewsletter,
-    },
-  });
+  await postSubscribeToNewsletter(email);
 
   // assume this always works
 }

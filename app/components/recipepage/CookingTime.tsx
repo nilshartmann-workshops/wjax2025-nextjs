@@ -12,27 +12,27 @@ export function CookingTime({ cookTime, preparationTime }: CookingTimeProps) {
 
   return (
     <div
-      className={"mt-3 w-full border-b border-dotted border-gray-300 pb-4 pt-4"}
+      className={"mt-3 w-full border-b border-dotted border-gray-300 pt-4 pb-4"}
     >
       <div className={"mb-4 flex items-center justify-between"}>
         <h2 className={"font-space text-3xl font-bold"}>Cooking time</h2>
         <div className={"flex w-full justify-between"}>
           <div className={"flex flex-1 items-center"}>
-            <i className="fa-regular fa-clock-four me-4 text-3xl text-orange_2"></i>
+            <i className="fa-regular fa-clock-four text-orange_2 me-4 text-3xl"></i>
             <div className={"font-inter text-gray-500"}>
               <div className={"font-medium"}>Cooking</div>
               <div>{formatMinuteDuration(cookTime)}</div>
             </div>
           </div>
           <div className={"flex flex-1 items-center"}>
-            <i className="fa-regular fa-clock-four me-4 text-3xl text-orange_2"></i>
+            <i className="fa-regular fa-clock-four text-orange_2 me-4 text-3xl"></i>
             <div className={"font-inter text-gray-500"}>
               <div className={"font-medium"}>Preperation</div>
               <div>{formatMinuteDuration(userPreprationTime)}</div>
             </div>
           </div>
           <div className={"flex flex-1 items-center"}>
-            <i className="fa-regular fa-clock-four me-4 text-3xl text-orange_2"></i>
+            <i className="fa-regular fa-clock-four text-orange_2 me-4 text-3xl"></i>
             <div className={"font-inter text-gray-500"}>
               <div className={"font-medium"}>Total</div>
               <div>{formatMinuteDuration(cookTime + userPreprationTime)}</div>

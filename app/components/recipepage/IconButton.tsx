@@ -16,8 +16,8 @@ export default function IconButton({
       <i
         className={twMerge(
           icon === "plus" ? "fa-circle-plus" : "fa-circle-minus",
-          "fa-solid p-2 text-orange_2",
-          disabled ? "" : "hover:cursor-pointer hover:text-orange_2-500",
+          "fa-solid text-orange_2 p-2",
+          disabled ? "" : "hover:text-orange_2-500 hover:cursor-pointer",
         )}
       />
     </button>

@@ -13,7 +13,7 @@
     "check:ts": "tsc --noEmit --skipLibCheck",
     "prettier:check": "prettier --check .",
     "prettier:write": "prettier --write .",
-    "openapi:generate": "typed-openapi -r zod /Users/nils/develop/entwicklerde-video-nextjs/recipify-backend/generated-api-doc.yaml -o app/components/api-types.ts && prettier --write app/components/api-types.ts"
+    "generate": "kubb generate"
   },
   "dependencies": {
     "@eslint/eslintrc": "^3.3.1",
@@ -27,21 +27,28 @@
     "react-dom": "19.1.0",
     "tailwind-merge": "^2.6.0",
     "use-debounce": "^10.0.4",
-    "zod": "^3.24.1",
-    "zod-form-data": "^2.0.4"
+    "zod": "^4.0.5",
+    "zod-form-data": "^3.0.0"
   },
   "devDependencies": {
+    "@kubb/cli": "^3.16.0",
+    "@kubb/core": "^3.16.0",
+    "@kubb/oas": "^3.16.0",
+    "@kubb/plugin-oas": "^3.16.0",
+    "@kubb/plugin-ts": "^3.16.0",
+    "@kubb/plugin-zod": "^3.16.0",
     "@tailwindcss/postcss": "^4.1.11",
     "@types/node": "^20.17.10",
     "@types/react": "19.1.3",
     "@types/react-dom": "19.1.3",
     "eslint": "^9.17.0",
     "eslint-config-next": "15.3.2",
+    "openapi-format": "^1.27.2",
     "postcss": "^8.4.49",
     "prettier": "^3.4.2",
     "prettier-plugin-tailwindcss": "^0.6.14",
+    "rimraf": "^6.0.1",
     "tailwindcss": "^4.1.11",
-    "typed-openapi": "^0.4.1",
     "typescript": "^5.7.2"
   },
   "packageManager": "pnpm@10.3.0+sha512.ee592eda8815a8a293c206bb0917c4bb0ff274c50def7cbc17be05ec641fc2d1b02490ce660061356bd0d126a4d7eb2ec8830e6959fb8a447571c631d5a2442d",

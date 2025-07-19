@@ -16,16 +16,16 @@ export function Button({
   return (
     <span
       className={twMerge(
-        "inline-flex transform items-center justify-center rounded-sm px-4 py-2 font-barlow font-normal text-white transition-all duration-500 ease-in-out hover:cursor-pointer hover:underline",
+        "font-barlow inline-flex transform items-center justify-center rounded-sm px-4 py-2 font-normal text-white transition-all duration-500 ease-in-out hover:cursor-pointer hover:underline",
         size === "lg" &&
-          "mb-2 mt-2 border-2 border-red bg-red p-4 text-2xl hover:border-red hover:bg-orange_2 hover:shadow-2xl hover:shadow-red",
-        size === "regular" && "mb-2 mt-2",
-        size === "regular" && "bg-orange_2 p-2 hover:bg-orange_2-500",
+          "border-red bg-red hover:border-red hover:bg-orange_2 hover:shadow-red mt-2 mb-2 border-2 p-4 text-2xl hover:shadow-2xl",
+        size === "regular" && "mt-2 mb-2",
+        size === "regular" && "bg-orange_2 hover:bg-orange_2-500 p-2",
         size === "regular" &&
           checked &&
-          "bg-green hover:cursor-default hover:bg-green hover:no-underline",
+          "bg-green hover:bg-green hover:cursor-default hover:no-underline",
         disabled &&
-          "cursor-default bg-orange_2-200 hover:cursor-default hover:bg-orange_2-200",
+          "bg-orange_2-200 hover:bg-orange_2-200 cursor-default hover:cursor-default",
       )}
     >
       {children}
@@ -83,10 +83,10 @@ type PageButtonProps = {
 };
 export function PageButton({ state: { state, label } }: PageButtonProps) {
   const buttonClassName = twMerge(
-    "inline-flex h-12 w-12 items-center justify-center rounded-sm px-4 py-2 font-barlow text-white",
+    "font-barlow inline-flex h-12 w-12 items-center justify-center rounded-sm px-4 py-2 text-white",
     state === "selectable" &&
       "bg-orange_2 hover:bg-orange_2-500 hover:underline",
-    state === "active" && "bg-green underline hover:bg-green",
+    state === "active" && "bg-green hover:bg-green underline",
     state === "disabled" && "bg-gray-300",
   );
   return <span className={buttonClassName}>{label}</span>;
@@ -101,7 +101,7 @@ export function ArrowButton({ direction, disabled }: ArrowButtonProps) {
     "inline-flex items-center justify-center rounded-full px-2 py-2 text-gray-700 transition-all duration-500 ease-in-out",
     disabled
       ? "cursor-default bg-gray-300 hover:bg-gray-300"
-      : "cursor-pointer bg-goldgray hover:bg-gray-700 hover:text-white",
+      : "bg-goldgray cursor-pointer hover:bg-gray-700 hover:text-white",
   );
   return (
     <span className={buttonClassName}>

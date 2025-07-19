@@ -25,7 +25,7 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
               />
             </div>
           </Link>
-          <H1 className={"mb-4 mt-4 font-space font-bold"}>
+          <H1 className={"font-space mt-4 mb-4 font-bold"}>
             <Link
               prefetch={true}
               href={`/recipes/${recipe.id}`}
@@ -34,7 +34,7 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
               {recipe.title}
             </Link>
           </H1>
-          <div className={"text mt-2 font-inter text-gray-500"}>
+          <div className={"text font-inter mt-2 text-gray-500"}>
             {recipe.headline}
           </div>
         </div>

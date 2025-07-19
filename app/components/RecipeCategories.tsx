@@ -22,7 +22,7 @@ export function RecipeCategories({ recipe, hideTime }: RecipeCategoriesProps) {
         <p
           key={c.id}
           className={
-            "me-2 inline-block rounded-sm border border-green bg-white p-2 text-[15px] text-green"
+            "border-green text-green me-2 inline-block rounded-sm border bg-white p-2 text-[15px]"
           }
         >
           <i className={c.icon} />

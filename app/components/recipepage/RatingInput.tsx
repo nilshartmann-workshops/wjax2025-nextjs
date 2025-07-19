@@ -21,7 +21,7 @@ export default function RatingInput({
 
     // 😱  😱  😱  😱  😱  😱  😱  😱  😱  😱  😱
     return twMerge(
-      "fa-star m-0 cursor-pointer appearance-none bg-white pe-2 text-orange_2 focus:outline-solid focus:outline-orange_2",
+      "fa-star text-orange_2 focus:outline-orange_2 m-0 cursor-pointer appearance-none bg-white pe-2 focus:outline-solid",
       starNo > 0 && "ps-2",
       isSelected || (starNo >= stars && isHovered && !disabled)
         ? "fa-solid"

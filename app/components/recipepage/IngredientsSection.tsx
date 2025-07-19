@@ -18,7 +18,7 @@ export default function IngredientsSection({ ingredients }: IngredientsProps) {
   const [servings, setServings] = useState(4);
   return (
     <>
-      <div className={"mb-8 mt-8 flex items-center justify-between"}>
+      <div className={"mt-8 mb-8 flex items-center justify-between"}>
         <h2 className={"font-space text-3xl font-bold"}>Ingredients</h2>
         <div
           className={

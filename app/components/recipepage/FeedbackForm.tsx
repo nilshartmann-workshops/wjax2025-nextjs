@@ -56,10 +56,10 @@ function FeedbackForm({
     <form action={formAction}>
       {/* <!-- Welcome back, ol' hidden friend --> */}
       <input type={"hidden"} name="recipeId" value={recipeId} />
-      <h2 className={"mb-4 font-space text-3xl font-bold"}>Your opinion?</h2>
+      <h2 className={"font-space mb-4 text-3xl font-bold"}>Your opinion?</h2>
       <div
         className={
-          "mb-8 rounded-2xl border border-dotted border-gray-300 bg-white p-8 font-inter text-gray-500 hover:border-solid"
+          "font-inter mb-8 rounded-2xl border border-dotted border-gray-300 bg-white p-8 text-gray-500 hover:border-solid"
         }
       >
         <div className={"mb-4 font-medium"}>Your name:</div>
@@ -69,7 +69,7 @@ function FeedbackForm({
             disabled={formDisabled}
             name={"commenter"}
             className={
-              "rounded-lg border-gray-300 pb-6 pt-6 hover:outline-solid hover:outline-orange_2 focus:outline-solid focus:outline-orange_2"
+              "hover:outline-orange_2 focus:outline-orange_2 rounded-lg border-gray-300 pt-6 pb-6 hover:outline-solid focus:outline-solid"
             }
           />
         </div>
@@ -90,7 +90,7 @@ function FeedbackForm({
             rows={4}
             name={"comment"}
             className={
-              "rounded-lg border-gray-300 pb-6 pt-3 focus:outline-solid focus:outline-orange_2"
+              "focus:outline-orange_2 rounded-lg border-gray-300 pt-3 pb-6 focus:outline-solid"
             }
             onChange={(e) => setCommentLength(e.target.value.length)}
             disabled={formDisabled}
@@ -114,14 +114,14 @@ function FeedbackForm({
         </div>
         {formState.result === "success" && (
           <div>
-            <div className={"mt-4 font-medium text-green"}>
+            <div className={"text-green mt-4 font-medium"}>
               Thanks for your submission!
             </div>
           </div>
         )}
         {formState.result === "error" && (
           <div>
-            <div className={"mt-4 font-medium text-red"}>
+            <div className={"text-red mt-4 font-medium"}>
               {formState.message}
             </div>
           </div>

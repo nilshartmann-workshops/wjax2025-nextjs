@@ -16,7 +16,7 @@ export default async function FeedbackList({
           <div
             key={f.id}
             className={
-              "mb-8 rounded-2xl border border-dotted border-gray-300 bg-white pb-8 pe-4 ps-4 pt-4"
+              "mb-8 rounded-2xl border border-dotted border-gray-300 bg-white ps-4 pe-4 pt-4 pb-8"
             }
           >
             <span className={"font-inter text-gray-500"}>
@@ -24,7 +24,7 @@ export default async function FeedbackList({
                 <div className={"font-medium"}>{f.commenter} </div>
                 <div className={"text-sm"}>{formatDate(f.createdAt)}</div>
               </div>
-              <div className={"mt-1 text-orange_2"}>
+              <div className={"text-orange_2 mt-1"}>
                 <RatingStars rating={f.rating} />
               </div>
               <div className={"mt-4"}>{f.comment}</div>

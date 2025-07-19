@@ -481,8 +481,8 @@ export const post_CreateRecipe = {
   response: z.unknown(),
 };
 
-export type get_GetRecipe = typeof get_GetRecipe;
-export const get_GetRecipe = {
+export type get_GetAdminRecipe = typeof get_GetAdminRecipe;
+export const get_GetAdminRecipe = {
   method: z.literal("GET"),
   path: z.literal("/api/admin/recipes/{recipeId}"),
   parameters: z.object({
@@ -561,8 +561,8 @@ export const get_Recipes = {
   response: PageResponseRecipeDto,
 };
 
-export type get_GetRecipe_1 = typeof get_GetRecipe_1;
-export const get_GetRecipe_1 = {
+export type get_GetRecipe = typeof get_GetRecipe;
+export const get_GetRecipe = {
   method: z.literal("GET"),
   path: z.literal("/api/recipes/{recipeId}"),
   parameters: z.object({
@@ -707,9 +707,9 @@ export const EndpointByMethod = {
     "/api/admin/me": get_GetMe,
     "/api/admin/meal-types": get_GetMealTypes,
     "/api/admin/recipe-dashboard-list": get_GetRecipeDashboardList,
-    "/api/admin/recipes/{recipeId}": get_GetRecipe,
+    "/api/admin/recipes/{recipeId}": get_GetAdminRecipe,
     "/api/recipes": get_Recipes,
-    "/api/recipes/{recipeId}": get_GetRecipe_1,
+    "/api/recipes/{recipeId}": get_GetRecipe,
     "/api/recipes/{recipeId}/explore": get_GetExploreRecipes,
     "/api/recipes/{recipeId}/feedback": get_GetFeedback,
     "/api/recipes/{recipeId}/feedbacks": get_GetFeedbacks,

@@ -1,7 +1,7 @@
 import { RecipeDto } from "@/app/components/api-types.ts";
 import { revalidatePath } from "next/cache";
-import { saveLike } from "@/app/components/queries.ts";
 import LikeButton from "@/app/components/LikeButton.tsx";
+import { saveLike } from "@/app/components/queries-neu.ts";
 
 type LikesWidgetProps = {
   recipe: RecipeDto;
