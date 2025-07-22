@@ -1,4 +1,4 @@
-import { PageResponseRecipeDto } from "@/app/components/api-types.ts";
+import { PageResponseRecipeDto } from "@/app/_generated";
 import RecipeCard from "@/app/components/recipelistpage/RecipeCard.tsx";
 
 type RecipeListProps = {

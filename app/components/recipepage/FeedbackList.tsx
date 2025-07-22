@@ -1,4 +1,5 @@
-import { GetRecipeFeedbacksResponse } from "../api-types.ts";
+import { GetRecipeFeedbacksResponse } from "@/app/_generated";
+
 import { formatDate } from "../format-date.ts";
 import { RatingStars } from "../RatingStars.tsx";
 

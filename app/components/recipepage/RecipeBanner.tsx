@@ -2,9 +2,8 @@ import "./RecipeBanner.css";
 
 import React from "react";
 
+import { DetailedRecipeDto } from "@/app/_generated";
 import { RecipeCategories } from "@/app/components/RecipeCategories.tsx";
-
-import { DetailedRecipeDto } from "../api-types.ts";
 
 type RecipeBannerProps = {
   recipe: DetailedRecipeDto;

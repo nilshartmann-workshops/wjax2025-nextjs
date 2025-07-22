@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 
-import { DetailedRecipeDto } from "../api-types.ts";
+import { DetailedRecipeDto } from "@/app/_generated";
 
 type InstructionsProps = {
   recipe: DetailedRecipeDto;

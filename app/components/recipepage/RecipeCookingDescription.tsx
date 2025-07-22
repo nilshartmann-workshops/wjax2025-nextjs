@@ -1,4 +1,4 @@
-import { DetailedRecipeDto } from "@/app/components/api-types.ts";
+import { DetailedRecipeDto } from "@/app/_generated";
 import { CookingTime } from "@/app/components/recipepage/CookingTime.tsx";
 import IngredientsSection from "@/app/components/recipepage/IngredientsSection.tsx";
 import { Instructions } from "@/app/components/recipepage/Instructions.tsx";

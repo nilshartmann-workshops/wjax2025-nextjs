@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { ExploreRecipeDto } from "@/app/components/api-types.ts";
+import { ExploreRecipeDto } from "@/app/_generated";
 import { H3 } from "@/app/components/Heading.tsx";
 
 type ExploreRecipeBoxProps = {

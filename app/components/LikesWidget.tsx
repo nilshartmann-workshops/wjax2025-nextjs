@@ -1,29 +1,17 @@
-import { revalidatePath } from "next/cache";
-
-import { RecipeDto } from "@/app/components/api-types.ts";
+import { RecipeDto } from "@/app/_generated";
 import LikeButton from "@/app/components/LikeButton.tsx";
-import { saveLike } from "@/app/components/queries-neu.ts";
 
 type LikesWidgetProps = {
   recipe: RecipeDto;
 };
 
 export function LikesWidget({ recipe }: LikesWidgetProps) {
-  async function handleSubmit() {
-    "use server";
-
+  function handleSubmit() {
     console.log("todo: IMPLEMENT LIKE FORM SUBMIT", recipe.id);
-
-    // WAS PASSIERT, WENN WIR JAVASCRIPT AUSSCHALTEN????
-
-    await saveLike(recipe.id);
-
-    revalidatePath("/recipes");
-    revalidatePath(`/recipes/${recipe.id}`);
   }
 
   return (
-    <form className={"inline-block"} action={handleSubmit}>
+    <form className={"inline-block"}>
       <LikeButton likes={recipe.likes} />
     </form>
   );

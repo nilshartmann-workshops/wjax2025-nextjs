@@ -1,17 +1,19 @@
 "use client";
 
-import { ReactNode, use, useState } from "react";
+import { useState } from "react";
 
+import { ExploreRecipeDto } from "@/app/_generated";
 import { ArrowButton } from "@/app/components/Button.tsx";
+import ExploreRecipeBox from "@/app/components/recipepage/ExploreRecipeBox.tsx";
 
 type ExploreRecipesProps = {
-  exploreRecipesPromise: Promise<ReactNode[]>;
+  exploreRecipes: ExploreRecipeDto[];
 };
 
 export default function ExploreRecipeSlider({
-  exploreRecipesPromise,
+  exploreRecipes,
 }: ExploreRecipesProps) {
-  const recipes = use(exploreRecipesPromise);
+  const recipes = exploreRecipes;
   const [selected, setSelected] = useState(0);
 
   const recipe = recipes[selected];
@@ -35,7 +37,7 @@ export default function ExploreRecipeSlider({
       >
         <ArrowButton direction={"left"} />
       </button>
-      {recipe}
+      <ExploreRecipeBox recipe={recipe} />
       <button
         onClick={() => handleClick(+1)}
         className={"absolute top-2 right-2"}

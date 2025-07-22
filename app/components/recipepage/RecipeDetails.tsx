@@ -1,6 +1,6 @@
 import { ReactNode } from "react";
 
-import { DetailedRecipeDto } from "@/app/components/api-types.ts";
+import { DetailedRecipeDto } from "@/app/_generated";
 import TwoColumnLayout from "@/app/components/layout/TwoColumnLayout.tsx";
 import { RecipeBanner } from "@/app/components/recipepage/RecipeBanner.tsx";
 import RecipeCookingDescription from "@/app/components/recipepage/RecipeCookingDescription.tsx";
@@ -12,7 +12,7 @@ type RecipePageLayoutProps = {
   sidebar?: ReactNode;
 };
 
-export default function RecipePageLayout({
+export default function RecipeDetails({
   recipe,
   sidebarTitle = "Explore Recipes",
   sidebar,

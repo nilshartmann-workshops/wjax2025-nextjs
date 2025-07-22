@@ -6,9 +6,9 @@ import {
   GetRecipeFeedbacksResponse,
   GetRecipeQueryResponse,
   IncrementLikesMutationResponse,
+  NewFeedback,
   PageResponseRecipeDto,
 } from "@/app/_generated";
-import { NewFeedback } from "@/app/components/api-types.ts";
 import {
   recipesPerPage,
   slowDown_AddFeedback,

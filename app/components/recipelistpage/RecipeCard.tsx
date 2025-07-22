@@ -1,8 +1,8 @@
 import Link from "next/link";
 
+import { RecipeDto } from "@/app/_generated";
 import { RecipeCategories } from "@/app/components/RecipeCategories.tsx";
 
-import { RecipeDto } from "../api-types.ts";
 import { H1 } from "../Heading.tsx";
 
 type RecipeCardProps = {
@@ -29,7 +29,7 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
           </Link>
           <H1 className={"font-space mt-4 mb-4 font-bold"}>
             <Link
-              prefetch={true}
+              prefetch={false}
               href={`/recipes/${recipe.id}`}
               className={"hover:text-orange_2 hover:underline"}
             >

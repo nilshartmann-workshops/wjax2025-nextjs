@@ -1,7 +1,6 @@
+import { RecipeDto } from "@/app/_generated";
 import { LikesWidget } from "@/app/components/LikesWidget.tsx";
 import OverallTime from "@/app/components/OverallTime.tsx";
-
-import { RecipeDto } from "./api-types.ts";
 
 type RecipeCategoriesProps = {
   recipe: RecipeDto;

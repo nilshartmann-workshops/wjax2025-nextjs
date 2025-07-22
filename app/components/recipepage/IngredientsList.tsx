@@ -1,4 +1,4 @@
-import { Ingredient } from "../api-types.ts";
+import { Ingredient } from "@/app/_generated";
 
 type IngredientListProps = {
   ingredients: Ingredient[];
