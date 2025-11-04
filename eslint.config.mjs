@@ -1,13 +1,14 @@
+import nextCoreWebVitals from "eslint-config-next/core-web-vitals";
+import nextTypescript from "eslint-config-next/typescript";
 import { dirname } from "path";
 import { fileURLToPath } from "url";
-import { FlatCompat } from "@eslint/eslintrc";
 import unusedImports from "eslint-plugin-unused-imports";
 import simpleImportSort from "eslint-plugin-simple-import-sort";
 import importPlugin from "eslint-plugin-import";
 
 // During the workshop this can be set to "false" in order to not
 // get annoying messages due to import statements in wrong order
-const enableImportRules = true;
+const enableImportRules = false;
 
 const importRules = enableImportRules
   ? {
@@ -22,14 +23,9 @@ const importRules = enableImportRules
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-});
-
 const eslintConfig = [
-  ...compat.config({
-    extends: ["next/core-web-vitals", "next/typescript"],
-  }),
+  ...nextCoreWebVitals,
+  ...nextTypescript,
   {
     plugins: {
       "unused-imports": unusedImports,
@@ -45,6 +41,16 @@ const eslintConfig = [
       "@typescript-eslint/no-unused-vars": "off",
       ...importRules,
     },
+  },
+  {
+    ignores: [
+      "node_modules/**",
+      ".next/**",
+      "out/**",
+      "build/**",
+      "next-env.d.ts",
+      "eslint.config.mjs",
+    ],
   },
 ];
 

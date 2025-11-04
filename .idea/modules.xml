@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/recipify-frontend-prepare.iml" filepath="$PROJECT_DIR$/.idea/recipify-frontend-prepare.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/wjax2025-nextjs.iml" filepath="$PROJECT_DIR$/.idea/wjax2025-nextjs.iml" />
     </modules>
   </component>
 </project>

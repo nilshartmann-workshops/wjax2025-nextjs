@@ -2,7 +2,7 @@ import { twMerge } from "tailwind-merge";
 
 type IconButtonProps = {
   icon: "plus" | "minus";
-  onButtonClick(): void;
+  onButtonClick?(): void;
   disabled?: boolean;
 };
 

@@ -19,6 +19,9 @@ type TimeState = {
 // close and open on hover only works so-la-la
 // but should be good enough for demo purposes
 export function Timer() {
+  // WO WIRD DIESE KOMPONENTE GERENDERT?
+  console.log("Timer", new Date().toLocaleTimeString());
+
   const [open, setOpen] = useState(false);
   const [canCloseOnLeave, setCanCloseOnLeave] = useState(true);
   const [time, setTime] = useState<TimeState>({ time: 0 });
@@ -116,6 +119,7 @@ export function Timer() {
     }
     if (timer.timeRemaining <= 0 && timer.timerId) {
       clearInterval(timer.timerId);
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setTimer({ state: "finished", timerId: null, timeRemaining: 0 });
     }
   }, [timer]);

@@ -1,15 +1,15 @@
-"use client";
-import { ReactNode, useState } from "react";
+import { ReactNode } from "react";
 import { twMerge } from "tailwind-merge";
 
 import { Marquee } from "@/app/components/Marquee.tsx";
+import { showBreakingNews } from "@/app/demo-config.tsx";
 
 interface BreakingNewsProps {
   children: ReactNode;
 }
 
 export default function BreakingNews({ children }: BreakingNewsProps) {
-  const [visible, setVisible] = useState(true);
+  const [visible] = [showBreakingNews];
 
   return (
     <div className={"flex"}>
@@ -22,14 +22,11 @@ export default function BreakingNews({ children }: BreakingNewsProps) {
           {children}
         </Marquee>
       )}
-      <button
-        onClick={() => setVisible(!visible)}
-        className={twMerge("cursor", visible ? "ms-4" : "rounded-lg")}
-      >
+      <button className={twMerge("cursor", visible ? "ms-4" : "rounded-lg")}>
         {visible ? (
           <i className="fa-regular fa-circle-xmark" />
         ) : (
-          <i className="fa-solid fa-otter" />
+          <i className="fa-solid fa-spoon" />
         )}
       </button>
     </div>

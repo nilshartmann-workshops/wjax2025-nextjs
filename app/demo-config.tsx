@@ -12,9 +12,9 @@ export const debounce_search = 0;
 
 export const slowDown_search = 0;
 
-export const showBreakingNews = true;
+export const showBreakingNews = false;
 
-export const showSkillChooser = true;
+export const showSkillChooser = false;
 
 // //////////////////////////////////////////////////////
 export const enableTanstackQueryDevTools = false;
