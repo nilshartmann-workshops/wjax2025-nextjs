@@ -112,6 +112,7 @@ export async function saveFeedback(recipeId: string, newFeedback: NewFeedback) {
 }
 
 export async function saveLike(recipeId: string) {
+  console.log("moin", recipeId);
   const response = await ky
     .patch(`api/recipes/${recipeId}/likes`, {
       searchParams: {
@@ -119,6 +120,8 @@ export async function saveLike(recipeId: string) {
       },
     })
     .json();
+
+  console.log("RESPONSE", response);
 
   return IncrementLikesMutationResponse.parse(response);
 }

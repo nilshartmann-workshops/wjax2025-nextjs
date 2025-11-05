@@ -6,6 +6,7 @@ import { CookingTime } from "@/app/components/recipepage/CookingTime.tsx";
 import { Instructions } from "@/app/components/recipepage/Instructions.tsx";
 import { RecipeBanner } from "@/app/components/recipepage/RecipeBanner.tsx";
 import { Sidebar } from "@/app/components/Sidebar.tsx";
+import IngredientsSection from "@/app/components/recipepage/IngredientsSection.tsx";
 
 type RecipePageLayoutProps = {
   recipe: DetailedRecipeDto;
@@ -26,7 +27,7 @@ export default function RecipeDetails({
           cookTime={recipe.cookTime}
           preparationTime={recipe.preparationTime}
         />
-        {/*<IngredientsSection ingredients={recipe.ingredients} />*/}
+        <IngredientsSection ingredients={recipe.ingredients} />
         <Instructions recipe={recipe} />
       </TwoColumnLayout>
     </>
