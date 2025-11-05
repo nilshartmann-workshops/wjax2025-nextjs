@@ -45,6 +45,7 @@ export default function RootLayout({
             </div>
           </div>
 
+          {/*"Globaler State" per Context*/}
           <SkillContextProvider>{children}</SkillContextProvider>
 
           <Footer />

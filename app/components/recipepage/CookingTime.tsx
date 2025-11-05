@@ -1,3 +1,4 @@
+"use client";
 import { useSkillContext } from "@/app/components/SkillContext.tsx";
 
 import { formatMinuteDuration } from "../FormatMinuteDuration";
@@ -8,9 +9,11 @@ type CookingTimeProps = {
 };
 
 export function CookingTime({ cookTime, preparationTime }: CookingTimeProps) {
-  const userPreprationTime = preparationTime;
+  // const userPreprationTime = preparationTime;
   // todo: use context to calculate userPreparationTime
-  // const userPreprationTime = useSkillContext().calculateTime(preparationTime);
+  const userPreprationTime = useSkillContext().calculateTime(preparationTime);
+
+  // Cooking Time bleibt identisch, die unabhängig von den Skills
 
   return (
     <div
