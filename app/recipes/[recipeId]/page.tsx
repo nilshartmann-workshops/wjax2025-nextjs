@@ -1,5 +1,7 @@
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 
+import LoadingIndicator from "@/app/components/LoadingIndicator.tsx";
 import {
   fetchExploreRecipes,
   fetchRecipe,
@@ -24,8 +26,8 @@ type RecipePageProps = {
 export default async function RecipePage({ params }: RecipePageProps) {
   const { recipeId } = await params;
 
-  // WASSERFALL KÜMMERN WIR UNS SPÄTER
-  const exploreRecipes = await fetchExploreRecipes(recipeId);
+  // KEIN WASSER FALL MEHR, DAFÜR GLOBAL LOADING INDICATOR
+  const exploreRecipesPromise = fetchExploreRecipes(recipeId);
 
   const recipe = await fetchRecipe(recipeId);
   if (!recipe) {
@@ -41,8 +43,17 @@ export default async function RecipePage({ params }: RecipePageProps) {
           CLIENT KOMPONENTE!!!
           Hier noch nichts Neues, Daten-Übergabe haben wir
           schon bei den Servings gesehen
+
+          -> WÄHREND WIR WARTEN,
+             IST DER REST DER SEITE INTERAKTIV
+             (z. B. Servings)
+
           */}
-          <ExploreRecipeSlider exploreRecipes={exploreRecipes} />
+          <Suspense fallback={<LoadingIndicator />}>
+            <ExploreRecipeSlider
+              exploreRecipesPromise={exploreRecipesPromise}
+            />
+          </Suspense>
         </SidebarBox>
       }
     />
