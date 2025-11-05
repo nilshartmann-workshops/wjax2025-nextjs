@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { Button } from "@/app/components/Button.tsx";
 import { H1 } from "@/app/components/Heading.tsx";
 
@@ -37,7 +39,9 @@ export default function LandingPage() {
           </p>
         </div>
         <div className="mt-10 flex justify-center">
-          <Button size={"lg"}>Let me in - I'm hungry! 😋</Button>
+          <Button size={"lg"}>
+            <Link href={"/recipes"}>Let me in - I'm hungry! 😋</Link>
+          </Button>
         </div>
       </div>
     </main>
