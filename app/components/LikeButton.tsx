@@ -1,3 +1,5 @@
+"use client";
+import { useFormStatus } from "react-dom";
 import { twMerge } from "tailwind-merge";
 
 import LikeIcon from "@/app/components/LikeIcon.tsx";
@@ -8,7 +10,8 @@ type LikeButtonProps = {
 };
 
 export default function LikeButton({ likes }: LikeButtonProps) {
-  const { pending } = { pending: false };
+  // Verweis auf Talk morgen "Async React"
+  const { pending } = useFormStatus();
   return (
     <button
       type={"submit"}
